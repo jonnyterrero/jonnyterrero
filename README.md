@@ -42,10 +42,10 @@ _Updated daily from public profile and repository data._
 
 | Platform | Progress |
 | --- | --- |
-| [**LeetCode**](https://leetcode.com/u/jterrero16/) | **34 solved** · 11 Easy · 18 Medium · 5 Hard |
+| [**LeetCode**](https://leetcode.com/u/jterrero16/) | **35 solved** · 11 Easy · 18 Medium · 6 Hard |
 | [**NeetCode**](https://github.com/jonnyterrero/Neetcode-Problems) | **32 problems** · 38 synchronized submissions |
 
-**Recent LeetCode accepts:** [Next Permutation](https://leetcode.com/problems/next-permutation/) · [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) · [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) · [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) · [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/)
+**Recent LeetCode accepts:** [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) · [Next Permutation](https://leetcode.com/problems/next-permutation/) · [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) · [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) · [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/)
 
 **Latest NeetCode sync:** Add: linked-list-cycle-detection - submission-0 · 2026-11-09
 <!--CODING_STATS_END-->
